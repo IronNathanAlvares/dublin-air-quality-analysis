@@ -1,0 +1,2 @@
+# This file ensures the Figures directory is tracked by Git
+# Visualization outputs will be saved here when running the notebook

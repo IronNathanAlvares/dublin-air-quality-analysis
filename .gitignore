@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Large CSV Data Files (too big for GitHub)
+CSV datasets/airview_dublincity_measurements_ugm3_csv/*.csv
+CSV datasets/*.csv
+*.csv
+
+# However, keep the directory structure
+!CSV datasets/.gitkeep
+!CSV datasets/airview_dublincity_measurements_ugm3_csv/.gitkeep
+
+# LaTeX build files
+*.aux
+*.lof
+*.lot
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# Backup files
+*_BACKUP_*.ipynb
+*.bak
+*.old
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project specific - keep markdown documentation
+!*.md
+
+# Keep Figures directory but ignore its contents initially
+Figures/*
+!Figures/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+~$*
